@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "markitdown-code"
+version = "0.1.0"
+description = "MarkItDown plugin: converts source code files into fenced Markdown code blocks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Akila Jayasinghe" }]
+dependencies = ["markitdown>=0.1.10"]
+
+[project.urls]
+Source = "https://github.com/Akila-Jayasinghe/markitdown-code"
+
+[project.entry-points."markitdown.plugin"]
+code_plugin = "markitdown_code"
